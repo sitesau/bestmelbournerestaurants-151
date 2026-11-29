@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1015,
+  "structure": "umbrella",
+  "slug": "bestmelbournerestaurants-151",
+  "project": "restaurants-melbourne-faq-93dbddbe163e06218226cf445774d2ca8b87d",
+  "parent_t1_ref": "bestmelbournerestaurants-014",
+  "node_role": "buffer",
+  "money_target": "bestmelbournerestaurants.com.au",
+  "primary_kw": "restaurants melbourne faq",
+  "intended_url": "https://sitesau.github.io/bestmelbournerestaurants-151/",
+  "tier": "T2",
+  "writeback_nonce": "90999c611bf7b2b9",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/restaurants-melbourne-bestmelbournerestaurants-014/",
+      "anchor": "restaurants melbourne explained",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
